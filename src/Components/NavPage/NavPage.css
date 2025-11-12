@@ -1,0 +1,19 @@
+.navbar {
+padding: 50px;
+    display: flex;
+    justify-content: left;
+    align-items: left;
+    gap: 30px;
+    height: 60px;
+}
+
+.navlink {
+   
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.navlink:hover {
+    text-decoration: underline;
+}
